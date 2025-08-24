@@ -1,0 +1,21 @@
+# Compiled files
+*.o
+*.elf
+*.hex
+*.map
+
+# Build directories
+build/
+dist/
+
+# IDE files
+*.bak
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Personal configuration (uncomment if needed)
+# config_local.h
