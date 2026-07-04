@@ -104,3 +104,7 @@ With minor modifications, this code could run on:
 - **STM32F103** - Even better performance
 
 The key insight is that **90% of the original functionality can be achieved with 25% of the code** by eliminating Arduino framework overhead and library bloat.
+
+## License
+
+This project is distributed under the MIT License. See [LICENSE](LICENSE).
